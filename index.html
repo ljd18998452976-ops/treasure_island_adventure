@@ -1,4 +1,5 @@
 
+
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>成长冒险游戏中心｜离线版</title>
 <style>
 :root{--ink:#15324d;--muted:#728397;--line:#dce6ed;--paper:#eef3f2;--yellow:#ffc83d;--coral:#ff665c;--navy:#17344f;--mint:#48c7a6}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 9% 0,#fff9df 0,transparent 26%),var(--paper);color:var(--ink);font-family:"Trebuchet MS","Microsoft YaHei",Arial,sans-serif}button{font:inherit;color:inherit}.app{min-height:100vh;padding:18px clamp(12px,3vw,38px) 38px}.top,.modes,.scores,.workspace{max-width:1580px;margin-left:auto;margin-right:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{display:flex;align-items:center;gap:13px}.logo{width:64px;height:64px;display:grid;place-items:center;background:var(--yellow);border:3px solid var(--navy);border-radius:18px 18px 7px 18px;box-shadow:6px 6px 0 var(--navy);font-weight:1000}.brand h1{margin:0;font-size:clamp(24px,3vw,38px)}.brand p{margin:5px 0 0;color:var(--muted);font-weight:800}.actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.btn{border:0;border-radius:13px;padding:11px 15px;font-weight:1000;cursor:pointer;transition:.16s}.btn:hover{transform:translateY(-2px)}.btn.soft{background:#fff;border:2px solid var(--line)}.btn.next{background:var(--navy);color:#fff;box-shadow:0 5px 0 #0c2234}.btn.coral{background:var(--coral);color:#fff;box-shadow:0 5px 0 #ca4a40}.btn.yellow{background:var(--yellow)}.btn.wide{width:100%}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}.modes{margin-top:24px;margin-bottom:15px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.mode{border:2px solid transparent;background:#fff;border-radius:21px;padding:14px 17px;min-height:84px;display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;text-align:left;column-gap:12px;cursor:pointer;box-shadow:0 8px 24px #17324d0f}.mode>span{grid-row:1/3;align-self:center;font-size:36px}.mode strong{align-self:end;font-size:17px}.mode small{color:var(--muted);font-weight:800}.mode.active{background:var(--yellow);border-color:var(--navy);box-shadow:5px 5px 0 var(--navy);transform:translate(-2px,-2px)}.scores{min-height:76px;margin-bottom:16px;padding:9px;display:flex;align-items:center;gap:8px;overflow-x:auto;background:var(--navy);border-radius:20px}.score-note{color:#cfe0eb;font-size:11px;font-weight:1000;padding:0 7px;white-space:nowrap}.score-empty{margin:auto;color:#d0dce4;font-weight:800}.chip{min-width:140px;border:0;border-radius:14px;padding:8px 10px;background:#ffffff18;color:#fff;display:flex;align-items:center;gap:8px;text-align:left;cursor:pointer}.chip.current{background:#fff;color:var(--ink);box-shadow:inset 0 -4px 0 var(--pc)}.avatar{width:35px;height:35px;border-radius:50%;display:grid;place-items:center;background:var(--pc);color:#fff;font-weight:1000;flex:0 0 auto}.chip b,.chip small{display:block}.chip small{opacity:.72}.now{margin-left:auto;color:var(--coral);font-size:10px;font-style:normal;font-weight:1000}.settle{margin-left:auto;flex:0 0 auto;border:0;border-radius:13px;padding:12px 15px;background:var(--yellow);font-weight:1000;cursor:pointer}.workspace{display:grid;grid-template-columns:248px minmax(560px,1fr) 280px;gap:16px}.panel{background:#fffffff0;border:1px solid #cddce5;border-radius:24px;box-shadow:0 16px 50px #17324d17}.side{padding:19px}.heading,.game-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.eyebrow{color:#7890a5;font-size:10px;font-weight:1000;letter-spacing:.16em}.heading h2,.game-head h2{margin:4px 0 0;font-size:21px}.badge,.auto{padding:6px 9px;border-radius:999px;background:#edf3f6;font-size:11px;font-weight:1000}.auto{background:#e9fff7;color:#207c67}.student-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:15px 0;max-height:440px;overflow:auto}.student{border:1px solid var(--line);border-radius:11px;background:#f9fbfc;padding:8px 6px;display:flex;align-items:center;gap:6px;font-size:12px;font-weight:900;cursor:pointer}.student i{font-style:normal;width:21px;height:21px;border-radius:50%;display:grid;place-items:center;background:#e8eef2;font-size:10px}.student.on{background:#fff7d5;border-color:var(--yellow)}.student.on i{background:var(--yellow)}.student:disabled{opacity:.72}.note{color:var(--muted);font-size:11px;line-height:1.55;font-weight:700}.turn{border:2px solid var(--pc);background:#f8fbfc;border-radius:15px;padding:14px;margin-bottom:12px}.turn small,.turn strong{display:block}.turn strong{font-size:25px;margin:3px 0}.turn p{margin:0;color:var(--muted);font-size:11px;font-weight:800}.stage{min-height:660px;padding:21px;position:relative;overflow:hidden}.stage:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(#b9c8d2 1px,transparent 1px);background-size:24px 24px;mask-image:linear-gradient(#000,transparent 45%)}.game-head{position:relative;z-index:2;padding-bottom:16px;border-bottom:1px solid var(--line)}.game-body{position:relative;z-index:1;min-height:570px}.island-layout,.robot-layout,.castle-layout{min-height:570px;display:grid;grid-template-columns:1.35fr .65fr;gap:19px;align-items:center}.island-map{min-height:515px;border-radius:50%;position:relative;background:#45b9d2;overflow:hidden;border:8px solid #b9ebeb;box-shadow:inset 0 0 0 6px #ffffff59}.island{position:absolute;inset:9%;border-radius:47%;background:#8dd668;border:15px solid #f8df88;box-shadow:inset 0 -22px 0 #2e914b29}.tiles{position:absolute;inset:8%;display:grid;grid-template-columns:repeat(4,1fr);gap:9px;align-content:center}.tile{aspect-ratio:1;border:2px solid #17324d2e;border-radius:45%;background:#eef6f6;cursor:pointer;box-shadow:0 5px 0 #17324d29;display:grid;place-items:center;align-content:center}.tile span{font-size:clamp(21px,3vw,35px)}.tile small{font-size:10px;font-weight:1000}.tile.open{background:#fff7d9;box-shadow:none}.tile.rare{background:#eadcff}.deco{position:absolute;font-size:42px;filter:drop-shadow(0 6px 0 #17324d26)}.palm{left:4%;top:3%}.mountain{right:4%;top:4%}.ruin{right:6%;bottom:2%}.instructions,.controls{padding:12px}.step{font-size:68px;color:#e4ebef;font-weight:1000;line-height:1}.instructions h3,.controls h3{margin:-8px 0 9px;font-size:24px}.instructions p,.controls p{color:var(--muted);line-height:1.6;font-weight:800}.mini{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0}.mini span{padding:8px 10px;background:#eff4f6;border-radius:11px;font-size:12px;font-weight:1000}.odds{padding:8px 10px;border-radius:11px;background:#fff0f0;color:#a54747;font-size:11px;font-weight:1000;margin:10px 0}.round-done{margin:12px 0;padding:12px;background:#fff2b8;border:2px solid var(--yellow);border-radius:14px;text-align:center;font-weight:1000}.robot-layout{grid-template-columns:.85fr 1.15fr}.factory{min-height:470px;border-radius:29px;background:linear-gradient(#1e3e58 0 68%,#142d41 68%);box-shadow:inset 0 0 0 7px #0e2739;display:grid;place-items:center;align-content:center;color:#fff}.robot{font-size:150px;filter:grayscale(.8)}.robot.s1{filter:none;transform:scale(1.04)}.robot.s2{filter:none;transform:scale(1.12)}.robot.s3{filter:drop-shadow(0 0 20px #ffe16b);transform:scale(1.2)}.meter{width:72%;height:14px;padding:3px;background:#0c2030;border-radius:99px}.meter i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#3bd4ba,#ffe054)}.crates{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:15px 0}.crate{aspect-ratio:1.15;border:0;border-radius:13px;background:#f5b44e;box-shadow:inset 0 0 0 4px #c47b2b,0 5px 0 #8f5a25;cursor:pointer;font-size:26px;font-weight:1000}.crate.open{background:#f8f0d9;box-shadow:inset 0 0 0 3px #d8c79d}.inventory{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin:16px 0}.part{opacity:.25;filter:grayscale(1);border:2px dashed var(--line);border-radius:12px;text-align:center;padding:7px 2px;font-size:23px}.part.owned{opacity:1;filter:none;border-style:solid;border-color:var(--mint);background:#edfff9}.part small{display:block;font-size:8px;font-weight:1000}.dual{display:grid;grid-template-columns:1fr 1fr;gap:9px}.castle-layout{grid-template-columns:1.15fr .85fr}.scene{min-height:485px;border-radius:29px;background:linear-gradient(#83d9ef 0 65%,#78c45f 65%);position:relative;overflow:hidden;box-shadow:inset 0 0 0 7px #d7f1df}.sun{position:absolute;right:8%;top:6%;font-size:58px}.cloud{position:absolute;font-size:53px;opacity:.85}.c1{left:8%;top:8%}.c2{right:28%;top:20%;font-size:37px}.building{position:absolute;inset:18% 8% 11%;display:grid;place-items:center;align-content:center;filter:drop-shadow(0 12px 0 #17324d24)}.building span{font-size:clamp(105px,15vw,185px);line-height:1}.building strong{background:#fff;padding:7px 13px;border-radius:99px}.resources{display:grid;gap:9px}.res{border:2px solid var(--line);border-radius:15px;background:#fff;padding:11px;display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:11px;text-align:left;cursor:pointer}.res span{grid-row:1/3;font-size:29px}.res small{color:var(--muted);font-weight:800}.activity{display:flex;flex-direction:column}.toast{margin:15px 0;min-height:100px;padding:16px;display:grid;place-items:center;text-align:center;color:#fff;background:var(--coral);border-radius:18px 18px 5px 18px;font-weight:1000;line-height:1.45;box-shadow:6px 6px 0 #c74b40}.progress{border:2px solid var(--pc);border-radius:16px;overflow:hidden}.phead{padding:10px;display:flex;align-items:center;gap:8px;background:#f7fafb}.phead b:last-child{margin-left:auto}.progress section{padding:6px 11px}.progress section p{margin:0;padding:6px 0;display:flex;justify-content:space-between;border-bottom:1px solid var(--line);font-size:11px}.history{margin-top:13px;flex:1}.history p{margin:0;padding:8px 0;border-bottom:1px solid var(--line);display:flex;gap:7px;color:var(--muted);font-size:11px;font-weight:800}.history i{font-style:normal;flex:0 0 auto;width:18px;height:18px;border-radius:50%;display:grid;place-items:center;background:#edf2f5;font-size:9px}.overlay{position:fixed;inset:0;z-index:50;background:#0c1f2fbf;display:grid;place-items:center;padding:18px}.modal{width:min(520px,100%);background:#fff;border-radius:28px;padding:28px;text-align:center;position:relative}.close{position:absolute;right:14px;top:10px;border:0;background:transparent;font-size:30px}.trophy{font-size:58px}.ranking{margin:19px 0;display:grid;gap:8px;text-align:left}.rank{display:grid;grid-template-columns:30px 40px 1fr auto;gap:8px;align-items:center;background:#f3f6f7;padding:9px 12px;border-radius:14px}.rank.win{background:#fff4bd;border:2px solid var(--yellow)}@media(max-width:1200px){.workspace{grid-template-columns:230px 1fr}.activity{grid-column:1/3}}@media(max-width:850px){.top{align-items:flex-start;flex-direction:column}.modes{grid-template-columns:1fr}.workspace{grid-template-columns:1fr}.side,.stage,.activity{grid-column:1}.student-grid{grid-template-columns:repeat(3,1fr);max-height:220px}.island-layout,.robot-layout,.castle-layout{grid-template-columns:1fr}.activity{display:block}}@media(max-width:560px){.app{padding:12px 8px}.actions{width:100%;display:grid;grid-template-columns:1fr 1fr}.modes{gap:8px}.student-grid{grid-template-columns:repeat(2,1fr)}.stage{padding:13px}.auto{display:none}.island-map{min-height:350px;border-width:5px}.island{inset:6%;border-width:8px}.tiles{gap:5px}.tile small{display:none}}
@@ -7,7 +8,15 @@
 <script>
 const STUDENTS=["Rocket","Cici","Joe","Cassie","Rachel","Bobo","Hannah","Leon","Sylvia","Gorman","Ryan","Aaron","Annie","Yuki","Linna","Helen","Ken","Charlie","Via","Eva","Zoey"],COLORS=["#ff6b6b","#4dabf7","#51cf66","#fcc419","#845ef7","#ff922b","#20c997","#f06595","#748ffc","#94d82d","#e8590c","#15aabf"],INFO={island:{icon:"🗺️",title:"神秘岛探险",sub:"揭开迷雾，收集地图碎片"},robot:{icon:"🤖",title:"机器人组装工厂",sub:"找零件、充能、完成升级"},castle:{icon:"🏰",title:"城堡建造师",sub:"收集材料，把营地建成城堡"}},PARTS={head:["🧠","智慧头部",2],arms:["🦾","机械手臂",1],legs:["🦿","动力双腿",1],core:["💠","中央芯片",3],shield:["🛡️","防护装甲",2]},ROBOT_STAGE_POINTS=[2,3,5],LEVELS=[{icon:"⛺",name:"探险营地"},{icon:"🏠",name:"森林木屋",cost:{wood:2,stone:1,crystal:0}},{icon:"🏡",name:"石墙庄园",cost:{wood:3,stone:3,crystal:0}},{icon:"🏰",name:"勇者城堡",cost:{wood:4,stone:4,crystal:1}},{icon:"✨🏰",name:"星光王国",cost:{wood:5,stone:5,crystal:2}}];
 const RULES={island:["选择一块还没有打开的迷雾。","揭晓后立即获得分数，并自动轮到下一位小朋友。","地图碎片和钥匙会记录在当前小朋友名下。","全部探索完后，点击“刷新岛屿”开始新一轮。"],robot:["打开神秘零件箱，领取零件时立即计分：头部2分、手臂1分、双腿1分、中央芯片3分、装甲2分。","能量电池得1分；重复零件会变成1格升级能量，同时得1分。","也可以选择“补充升级能量”，但充能本身不计分。","零件和升级能量达到要求后点击“升级机器人”：前两次升级分别得2分、3分。","组装成完整的终极机器人时额外得5分。每次有效行动后自动换人，老师也可以手动切换。"],castle:["每回合选择收集木材、石头或水晶。","材料足够时，点击建造按钮升级城堡；建造成功才会得分。","城堡会依次升级：营地、木屋、庄园、城堡、星光王国。","每次有效行动后自动换人；材料不够时不会扣分。"]};
-let selected=[],players=[],started=false,mode="island",soundOn=true,island=[],crates=[],turn={island:0,robot:0,castle:0},toasts={island:"先选择小朋友，再开始探险吧！",robot:"先选择小朋友，再开始组装吧！",castle:"先选择小朋友，再开始建造吧！"},logs={island:["等待游戏开始…"],robot:["等待游戏开始…"],castle:["等待游戏开始…"]},audioCtx=null;const $=id=>document.getElementById(id);function shuffle(a){const r=[...a];for(let i=r.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[r[i],r[j]]=[r[j],r[i]]}return r}function rollPoints(){const r=Math.random();return r<.34?1:r<.66?2:r<.88?3:r<.97?4:5}function makeIsland(){return shuffle(["shell","shell","shell","shell","coin","coin","coin","gem","gem","map","map","key"]).map((reward,id)=>({id,reward,points:rollPoints(),open:false}))}function makeCrates(){return shuffle([...Object.keys(PARTS),"energy","energy","energy"]).map((reward,id)=>({id,reward,open:false}))}function newPlayer(name,i){return{name,color:COLORS[i%COLORS.length],scores:{island:0,robot:0,castle:0},island:{fragments:0,keys:0,explored:0},robot:{parts:[],energy:0,stage:0},castle:{wood:0,stone:0,crystal:0,stage:0}}}function current(){return players[turn[mode]]}function score(p){return p.scores[mode]}function tone(kind="move"){if(!soundOn)return;try{audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.frequency.value=kind==="rare"?760:kind==="good"?580:390;g.gain.setValueAtTime(.0001,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.07,audioCtx.currentTime+.01);g.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.15);o.connect(g).connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+.17)}catch(e){}}function announce(msg,kind="move"){toasts[mode]=msg;logs[mode]=[msg,...logs[mode]].slice(0,8);tone(kind)}function guard(){if(!started||!current()){announce("请先选择小朋友并点击“开始新局”");render();return false}return true}function nextPlayer(manual=false){if(!guard())return;turn[mode]=(turn[mode]+1)%players.length;if(manual)announce("老师手动切换：轮到 "+current().name);render()}function finish(msg,update,kind="good"){const p=current();if(!p)return;if(update)update(p);announce(p.name+"："+msg,kind);turn[mode]=(turn[mode]+1)%players.length;render()}
+let selected=[],players=[],started=false,mode="island",soundOn=true,island=[],crates=[],turn={island:0,robot:0,castle:0},toasts={island:"先选择小朋友，再开始探险吧！",robot:"先选择小朋友，再开始组装吧！",castle:"先选择小朋友，再开始建造吧！"},logs={island:["等待游戏开始…"],robot:["等待游戏开始…"],castle:["等待游戏开始…"]},audioCtx=null;const $=id=>document.getElementById(id);function shuffle(a){const r=[...a];for(let i=r.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[r[i],r[j]]=[r[j],r[i]]}return r}// Random discovery rewards only: 1=45%, 2=35%, 3=18%, 5=1.9%, 10=0.1%.
+function rollDiscoveryPoints(){
+  const r=Math.random();
+  return r<.45?1:r<.80?2:r<.98?3:r<.999?5:10;
+}
+function discoveryMessage(label,points){
+  return label+" +"+points+"分"+(points===10?" 🌟 SUPER LUCKY！超级彩蛋！":points===5?" ✨ 幸运惊喜！":"");
+}
+function rollPoints(){const r=Math.random();return r<.34?1:r<.66?2:r<.88?3:r<.97?4:5}function makeIsland(){return shuffle(["shell","shell","shell","shell","coin","coin","coin","gem","gem","map","map","key"]).map((reward,id)=>({id,reward,points:rollDiscoveryPoints(),open:false}))}function makeCrates(){return shuffle([...Object.keys(PARTS),"energy","energy","energy"]).map((reward,id)=>({id,reward,points:rollDiscoveryPoints(),open:false}))}function newPlayer(name,i){return{name,color:COLORS[i%COLORS.length],scores:{island:0,robot:0,castle:0},island:{fragments:0,keys:0,explored:0},robot:{parts:[],energy:0,stage:0},castle:{wood:0,stone:0,crystal:0,stage:0}}}function current(){return players[turn[mode]]}function score(p){return p.scores[mode]}function tone(kind="move"){if(!soundOn)return;try{audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.frequency.value=kind==="rare"?760:kind==="good"?580:390;g.gain.setValueAtTime(.0001,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.07,audioCtx.currentTime+.01);g.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.15);o.connect(g).connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+.17)}catch(e){}}function announce(msg,kind="move"){toasts[mode]=msg;logs[mode]=[msg,...logs[mode]].slice(0,8);tone(kind)}function guard(){if(!started||!current()){announce("请先选择小朋友并点击“开始新局”");render();return false}return true}function nextPlayer(manual=false){if(!guard())return;turn[mode]=(turn[mode]+1)%players.length;if(manual)announce("老师手动切换：轮到 "+current().name);render()}function finish(msg,update,kind="good"){const p=current();if(!p)return;if(update)update(p);announce(p.name+"："+msg,kind);turn[mode]=(turn[mode]+1)%players.length;render()}
 function toggleStudent(n){if(started)return;selected=selected.includes(n)?selected.filter(x=>x!==n):[...selected,n];render()}function startGame(){if(!selected.length){toasts[mode]="请先选择至少一位小朋友";render();return}const ordered=STUDENTS.filter(n=>selected.includes(n));players=ordered.map(newPlayer);turn={island:0,robot:0,castle:0};started=true;island=makeIsland();crates=makeCrates();Object.keys(INFO).forEach(k=>{toasts[k]=ordered[0]+" 先开始，选择一个行动吧！";logs[k]=[INFO[k].title+"开始，轮到 "+ordered[0]]});tone("good");render()}function reselect(){selected=[];players=[];started=false;turn={island:0,robot:0,castle:0};island=makeIsland();crates=makeCrates();toasts={island:"先选择小朋友，再开始探险吧！",robot:"先选择小朋友，再开始组装吧！",castle:"先选择小朋友，再开始建造吧！"};logs={island:["等待游戏开始…"],robot:["等待游戏开始…"],castle:["等待游戏开始…"]};$("modal").innerHTML="";render()}function restartCurrent(){if(!guard())return;players.forEach(p=>{p.scores[mode]=0;if(mode==="island")p.island={fragments:0,keys:0,explored:0};if(mode==="robot")p.robot={parts:[],energy:0,stage:0};if(mode==="castle")p.castle={wood:0,stone:0,crystal:0,stage:0}});if(mode==="island")island=makeIsland();if(mode==="robot")crates=makeCrates();turn[mode]=0;logs[mode]=[INFO[mode].title+"已重新开始"];toasts[mode]="分数和进度已清零，轮到 "+current().name;tone("good");render()}function setMode(m){mode=m;render()}function selectPlayer(i){if(started){turn[mode]=i;announce("老师指定：轮到 "+current().name);render()}}
 function explore(id){if(!guard())return;const t=island.find(x=>x.id===id);if(!t||t.open)return;t.open=true;const label={shell:"发现漂亮贝壳",coin:"找到金币",gem:"发现稀有宝石",map:"找到地图碎片",key:"找到古堡钥匙"}[t.reward],rare=t.points>=4;finish(label+" +"+t.points,p=>{p.scores.island+=t.points;p.island.fragments+=t.reward==="map"?1:0;p.island.keys+=t.reward==="key"?1:0;p.island.explored++},rare?"rare":"good")}function refreshIsland(){if(!guard())return;island=makeIsland();announce("岛屿已经刷新，新的迷雾出现了");render()}function openCrate(id){if(!guard())return;const b=crates.find(x=>x.id===id);if(!b||b.open)return;b.open=true;if(b.reward==="energy"){b.points=1;finish("找到能量电池 +1分",p=>{p.robot.energy++;p.scores.robot++});return}const p=current(),label=PARTS[b.reward][1],pts=PARTS[b.reward][2];if(p.robot.parts.includes(b.reward)){b.points=1;finish("重复的"+label+"转成1格升级能量 +1分",x=>{x.robot.energy++;x.scores.robot++})}else{b.points=pts;finish("获得"+label+" +"+pts+"分",x=>{x.robot.parts.push(b.reward);x.scores.robot+=pts},pts>=3?"rare":"good")}}function refreshCrates(){if(!guard())return;crates=makeCrates();announce("新一批神秘零件箱送到了");render()}function charge(){if(!guard())return;const a=Math.random()<.22?2:1;finish("补充升级能量 +"+a+"格",p=>p.robot.energy+=a,a===2?"rare":"good")}function upgradeRobot(){if(!guard())return;const p=current(),needs=[{parts:2,energy:1},{parts:4,energy:2},{parts:5,energy:3}],n=needs[p.robot.stage];if(!n){announce(p.name+" 的终极机器人已经完成！");render();return}if(p.robot.parts.length<n.parts||p.robot.energy<n.energy){announce("还需要 "+n.parts+" 种零件和 "+n.energy+" 格升级能量才能升级");render();return}const next=p.robot.stage+1,pts=ROBOT_STAGE_POINTS[p.robot.stage],complete=next===3;finish((complete?"完整机器人组装成功":"机器人升级到第"+next+"阶段")+" +"+pts+"分",p=>{p.scores.robot+=pts;p.robot.stage=next;p.robot.energy-=n.energy},complete?"rare":"good")}function gather(r){if(!guard())return;const rare=Math.random()<(r==="crystal"?.14:.28),a=rare?2:1,label={wood:"木材",stone:"石头",crystal:"水晶"}[r];finish("收集"+label+" +"+a+"份",p=>p.castle[r]+=a,rare?"rare":"good")}function buildCastle(){if(!guard())return;const p=current(),lv=LEVELS[p.castle.stage+1];if(!lv){announce(p.name+" 的星光王国已经建成！");render();return}const c=lv.cost;if(p.castle.wood<c.wood||p.castle.stone<c.stone||p.castle.crystal<c.crystal){announce("建造“"+lv.name+"”需要：木"+c.wood+" / 石"+c.stone+" / 晶"+c.crystal);render();return}const pts=rollPoints();finish("建成"+lv.name+" +"+pts,p=>{p.scores.castle+=pts;p.castle.wood-=c.wood;p.castle.stone-=c.stone;p.castle.crystal-=c.crystal;p.castle.stage++},pts>=4?"rare":"good")}
 function progressValue(p){return mode==="island"?p.island.fragments+p.island.keys:mode==="robot"?p.robot.stage*3+p.robot.parts.length:p.castle.stage*3}function showRules(){$("modal").innerHTML='<div class="overlay"><div class="modal"><button class="close" onclick="closeResults()">×</button><div class="trophy">'+INFO[mode].icon+'</div><p class="eyebrow">HOW TO PLAY</p><h2>'+INFO[mode].title+'规则</h2><div style="text-align:left;margin:18px 0;display:grid;gap:9px">'+RULES[mode].map((r,i)=>'<div style="display:grid;grid-template-columns:28px 1fr;gap:9px;align-items:start;background:#f3f6f7;padding:11px;border-radius:13px"><strong style="width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:#ffc83d">'+(i+1)+'</strong><span style="line-height:1.55;font-weight:800">'+r+'</span></div>').join('')+'</div><div class="note" style="background:#eef9f6;padding:12px;border-radius:12px">三款游戏独立计分；“重开当前游戏”只会清零现在这一款。</div><button class="btn coral wide" style="margin-top:14px" onclick="closeResults()">知道了，开始玩</button></div></div>'}function showResults(){if(!started)return;const rank=[...players].sort((a,b)=>score(b)-score(a)||progressValue(b)-progressValue(a));$("modal").innerHTML='<div class="overlay"><div class="modal"><button class="close" onclick="closeResults()">×</button><div class="trophy">🏆</div><p>'+INFO[mode].title+' · FINAL</p><h2>'+rank[0].name+' 获胜！</h2><p class="note">这里只结算当前游戏。</p><div class="ranking">'+rank.map((p,i)=>'<div class="rank '+(i===0?'win':'')+'"><strong>'+(i+1)+'</strong><span class="avatar" style="--pc:'+p.color+'">'+p.name[0]+'</span><b>'+p.name+'</b><strong>'+score(p)+' 分</strong></div>').join('')+'</div><button class="btn coral wide" onclick="closeResults()">继续玩</button></div></div>'}function closeResults(){$("modal").innerHTML=""}
@@ -60,10 +69,10 @@ Object.assign(INFO,{
   pet:{icon:"🐾",title:"魔法宠物屋",sub:"照顾宠物，陪伴它成长"}
 });
 Object.assign(RULES,{
-  dino:["先孵化一颗神秘恐龙蛋，孵化时立即得1至3分。","寻找食物时立即获得食物和分数。","食物足够后可以让恐龙成长：成长为少年得3分，成长为成年恐龙得5分。","成年后可以领取新恐龙蛋，继续培养下一只。"],
+  dino:["先孵化一颗神秘恐龙蛋，孵化时立即获得随机分数。","寻找食物时立即获得食物和分数。","食物足够后可以让恐龙成长：成长为少年得3分，成长为成年恐龙得5分。","成年后可以领取新恐龙蛋，继续培养下一只。"],
   garden:["打开神秘园艺包，随机获得种子、水滴、阳光或肥料，并立即得分。","材料足够时点击“培育花朵”，依次长成小苗、花朵和梦幻花朵。","三次成长分别奖励2分、3分和5分。","梦幻花朵完成后可以开启新花圃。"],
-  chef:["打开神秘冰箱领取食材，每种食材会立即获得1至3分。","根据食谱收集面包、鸡蛋、牛奶、水果和奶酪。","材料足够时点击对应菜品进行制作，完成一道菜额外得5分。","冰箱全部打开后，可以点击“补充冰箱”继续游戏。"],
-  aquarium:["选择一个还没有探索的潜水点，揭晓海洋生物并立即得分。","1至3分比较常见，4至5分为稀有发现。","收集四种不同的海洋生物后，可以完成一个水族箱并额外得5分。","潜水点全部打开后，可以刷新海域继续探索。"],
+  chef:["打开神秘冰箱领取食材，每次领取立即获得随机分数。","根据食谱收集面包、鸡蛋、牛奶、水果和奶酪。","材料足够时点击对应菜品进行制作，完成一道菜额外得5分。","冰箱全部打开后，可以点击“补充冰箱”继续游戏。"],
+  aquarium:["选择一个还没有探索的潜水点，揭晓海洋生物并立即得分。","发现的生物种类和分数分别随机，生物收集规则不变。","收集四种不同的海洋生物后，可以完成一个水族箱并额外得5分。","潜水点全部打开后，可以刷新海域继续探索。"],
   train:["打开神秘包裹，收集车头、车厢、乘客、货物和燃料，并立即得分。","发车需要1个车头、3节车厢、1名乘客、1份货物和2格燃料。","成功发车额外得5分，并记录一列完成的小火车。","包裹全部打开后，可以点击“补充包裹”继续收集。"],
   pet:["先从小狗、小猫、小兔和小龙中选择一只宠物，领养得1分。","喂食、洗澡、玩耍或训练可以获得爱心和分数。","积满3颗爱心成长为少年宠物，奖励3分；再积满5颗爱心成为成年宠物，奖励5分。","成年后可以领养新宠物继续培养。"]
 });
@@ -146,18 +155,18 @@ newPlayer=function(name,i){
 let chefBoxes=[],seaSpots=[],trainBoxes=[];
 function makeChefBoxes(){
   return shuffle(["bread","bread","bread","egg","egg","egg","milk","milk","fruit","fruit","cheese","cheese"])
-    .map((reward,id)=>({id,reward,open:false,points:CHEF_ITEMS[reward].points}));
+    .map((reward,id)=>({id,reward,open:false,points:rollDiscoveryPoints()}));
 }
 function randomSeaReward(){
   const r=Math.random();
   return r<.28?"fish":r<.52?"star":r<.70?"turtle":r<.86?"coral":r<.96?"pearl":r<.99?"shell":"gold";
 }
 function makeSeaSpots(){
-  return Array.from({length:12},(_,id)=>{const reward=randomSeaReward();return{id,reward,open:false,points:SEA_ITEMS[reward].points}});
+  return Array.from({length:12},(_,id)=>{const reward=randomSeaReward();return{id,reward,open:false,points:rollDiscoveryPoints()}});
 }
 function makeTrainBoxes(){
   return shuffle(["engine","engine","carriage","carriage","carriage","carriage","carriage","passenger","passenger","cargo","fuel","fuel"])
-    .map((reward,id)=>({id,reward,open:false,points:TRAIN_ITEMS[reward].points}));
+    .map((reward,id)=>({id,reward,open:false,points:rollDiscoveryPoints()}));
 }
 function resetExtraBoards(){chefBoxes=makeChefBoxes();seaSpots=makeSeaSpots();trainBoxes=makeTrainBoxes()}
 function initialToast(k){
@@ -233,15 +242,15 @@ function adoptDino(){
   if(!guard())return;
   const p=current();
   if(p.dino.type){announce("这只恐龙已经孵化，请先继续喂养它");render();return}
-  const d=DINO_TYPES[Math.floor(Math.random()*DINO_TYPES.length)];
-  finish("孵出了"+d.name+" +"+d.points+"分",x=>{x.dino.type=d.id;x.dino.stage=1;x.scores.dino+=d.points},d.points>=3?"rare":"good");
+  const d=DINO_TYPES[Math.floor(Math.random()*DINO_TYPES.length)],pts=rollDiscoveryPoints();
+  finish(discoveryMessage("孵出了"+d.name,pts),x=>{x.dino.type=d.id;x.dino.stage=1;x.scores.dino+=pts},pts>=5?"rare":"good");
 }
 function findDinoFood(){
   if(!guard())return;
   const p=current();
   if(!p.dino.type){announce("请先孵化一颗恐龙蛋");render();return}
-  const a=Math.random()<.25?2:1;
-  finish("找到恐龙食物 "+a+"份，+"+a+"分",x=>{x.dino.food+=a;x.scores.dino+=a},a===2?"rare":"good");
+  const a=Math.random()<.25?2:1,pts=rollDiscoveryPoints();
+  finish(discoveryMessage("找到恐龙食物 "+a+"份，",pts),x=>{x.dino.food+=a;x.scores.dino+=pts},pts>=5?"rare":"good");
 }
 function growDino(){
   if(!guard())return;
@@ -264,8 +273,8 @@ function collectGarden(){
   if(!guard())return;
   const pool=["seed","water","water","sun","sun","fertilizer"],key=pool[Math.floor(Math.random()*pool.length)],item=GARDEN_ITEMS[key];
   const amount=(key==="water"||key==="sun")&&Math.random()<.22?2:1;
-  const pts=key==="fertilizer"?3:amount*item.points;
-  finish("获得"+item.name+" "+amount+"份，+"+pts+"分",p=>{p.garden[key]+=amount;p.scores.garden+=pts},pts>=3?"rare":"good");
+  const pts=rollDiscoveryPoints();
+  finish(discoveryMessage("获得"+item.name+" "+amount+"份，",pts),p=>{p.garden[key]+=amount;p.scores.garden+=pts},pts>=3?"rare":"good");
 }
 function growGarden(){
   if(!guard())return;
@@ -292,7 +301,7 @@ function openChefBox(id){
   if(!b||b.open)return;
   b.open=true;
   const item=CHEF_ITEMS[b.reward];
-  finish("获得"+item.name+" +"+b.points+"分",p=>{p.chef.items[b.reward]++;p.scores.chef+=b.points},b.points>=3?"rare":"good");
+  finish(discoveryMessage("获得"+item.name,b.points),p=>{p.chef.items[b.reward]++;p.scores.chef+=b.points},b.points>=3?"rare":"good");
 }
 function refreshChef(){if(!guard())return;chefBoxes=makeChefBoxes();announce("冰箱已经补充了新的神秘食材");render()}
 function cookDish(key){
@@ -308,7 +317,7 @@ function dive(id){
   if(!s||s.open)return;
   s.open=true;
   const item=SEA_ITEMS[s.reward];
-  finish("发现"+item.name+" +"+s.points+"分",p=>{p.aquarium.found++;if(!p.aquarium.creatures.includes(s.reward))p.aquarium.creatures.push(s.reward);p.scores.aquarium+=s.points},s.points>=4?"rare":"good");
+  finish(discoveryMessage("发现"+item.name,s.points),p=>{p.aquarium.found++;if(!p.aquarium.creatures.includes(s.reward))p.aquarium.creatures.push(s.reward);p.scores.aquarium+=s.points},s.points>=4?"rare":"good");
 }
 function refreshSea(){if(!guard())return;seaSpots=makeSeaSpots();announce("新的海域已经开放");render()}
 function completeAquarium(){
@@ -324,7 +333,7 @@ function openTrainBox(id){
   if(!b||b.open)return;
   b.open=true;
   const item=TRAIN_ITEMS[b.reward];
-  finish("获得"+item.name+" +"+b.points+"分",p=>{p.train.items[b.reward]++;p.scores.train+=b.points},b.points>=3?"rare":"good");
+  finish(discoveryMessage("获得"+item.name,b.points),p=>{p.train.items[b.reward]++;p.scores.train+=b.points},b.points>=3?"rare":"good");
 }
 function refreshTrain(){if(!guard())return;trainBoxes=makeTrainBoxes();announce("新的快递包裹已经送到");render()}
 function launchTrain(){
@@ -345,8 +354,8 @@ function carePet(key){
   const p=current();
   if(!p.pet.type){announce("请先选择一只宠物");render();return}
   if(p.pet.stage>=2){announce("宠物已经成年，可以领养新宠物");render();return}
-  const a=Math.random()<.25?2:1,bonus=Math.random()<.12;
-  finish(PET_ACTIONS[key].name+"获得"+a+"颗爱心，+"+a+"分"+(bonus?"，还找到一个小装饰！":""),x=>{x.pet.hearts+=a;x.scores.pet+=a;if(bonus)x.pet.accessories++},a===2||bonus?"rare":"good");
+  const a=Math.random()<.25?2:1,bonus=Math.random()<.12,pts=rollDiscoveryPoints();
+  finish(discoveryMessage(PET_ACTIONS[key].name+"获得"+a+"颗爱心，",pts)+(bonus?"，还找到一个小装饰！":""),x=>{x.pet.hearts+=a;x.scores.pet+=pts;if(bonus)x.pet.accessories++},pts>=5||bonus?"rare":"good");
 }
 function growPet(){
   if(!guard())return;
@@ -367,7 +376,7 @@ function newPet(){
 
 function renderDino(){
   const p=current()||newPlayer("?",0),d=p.dino,info=DINO_TYPES.find(x=>x.id===d.type),stageNames=["神秘恐龙蛋","恐龙幼崽","少年恐龙","成年恐龙"];
-  return `<div class="extra-layout"><div class="feature-scene dino-bg"><div class="hero-emoji">${info?info.icon:"🥚"}</div><strong class="hero-title">${info?info.name:"等待孵化"}</strong><p class="hero-sub">${stageNames[d.stage]} · 食物 ${d.food}份</p><div class="track"><i style="width:${Math.min(100,d.food/3*100)}%"></i></div><div class="collection"><span>🏅<small>成年 ${d.adults}只</small></span></div></div><div class="controls"><span class="step">04</span><h3>孵化、喂养、成长</h3><p>先孵化恐龙蛋，再寻找食物让它成长。</p><div class="action-grid"><button class="action-card" onclick="adoptDino()"><span>🥚</span>孵化恐龙蛋<small>首次获得1–3分</small></button><button class="action-card" onclick="findDinoFood()"><span>🥩</span>寻找食物<small>立即获得食物和分数</small></button><button class="action-card" onclick="growDino()"><span>⬆️</span>恐龙成长<small>少年+3 / 成年+5</small></button><button class="action-card" onclick="newDinoEgg()"><span>🪺</span>领取新蛋<small>成年后继续下一只</small></button></div></div></div>`;
+  return `<div class="extra-layout"><div class="feature-scene dino-bg"><div class="hero-emoji">${info?info.icon:"🥚"}</div><strong class="hero-title">${info?info.name:"等待孵化"}</strong><p class="hero-sub">${stageNames[d.stage]} · 食物 ${d.food}份</p><div class="track"><i style="width:${Math.min(100,d.food/3*100)}%"></i></div><div class="collection"><span>🏅<small>成年 ${d.adults}只</small></span></div></div><div class="controls"><span class="step">04</span><h3>孵化、喂养、成长</h3><p>先孵化恐龙蛋，再寻找食物让它成长。</p><div class="action-grid"><button class="action-card" onclick="adoptDino()"><span>🥚</span>孵化恐龙蛋<small>通常1–3分，偶有惊喜</small></button><button class="action-card" onclick="findDinoFood()"><span>🥩</span>寻找食物<small>立即获得食物和分数</small></button><button class="action-card" onclick="growDino()"><span>⬆️</span>恐龙成长<small>少年+3 / 成年+5</small></button><button class="action-card" onclick="newDinoEgg()"><span>🪺</span>领取新蛋<small>成年后继续下一只</small></button></div></div></div>`;
 }
 function renderGarden(){
   const p=current()||newPlayer("?",0),g=p.garden,icons=["🪴","🌱","🌷","🌈🌸"],names=["空花盆","绿色小苗","漂亮花朵","梦幻花朵"];
@@ -421,7 +430,7 @@ renderProgress=function(){
   $("progress").innerHTML='<div class="progress" style="--pc:'+p.color+'"><div class="phead"><span class="avatar" style="--pc:'+p.color+'">'+p.name[0]+'</span><div><small>当前玩家</small><b>'+p.name+'</b></div><b>'+score(p)+' 分</b></div><section>'+rows.map(r=>'<p><span>'+r[0]+'</span><strong>'+r[1]+'</strong></p>').join('')+'</section></div>';
 };
 showRules=function(){
-  $("modal").innerHTML='<div class="overlay"><div class="modal"><button class="close" onclick="closeResults()">×</button><div class="trophy">'+INFO[mode].icon+'</div><p class="eyebrow">HOW TO PLAY</p><h2>'+INFO[mode].title+'规则</h2><div style="text-align:left;margin:18px 0;display:grid;gap:9px">'+RULES[mode].map((r,i)=>'<div style="display:grid;grid-template-columns:28px 1fr;gap:9px;align-items:start;background:#f3f6f7;padding:11px;border-radius:13px"><strong style="width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:#ffc83d">'+(i+1)+'</strong><span style="line-height:1.55;font-weight:800">'+r+'</span></div>').join('')+'</div><div class="note" style="background:#eef9f6;padding:12px;border-radius:12px">九款游戏全部独立计分；“重开当前游戏”只会清零现在这一款。</div><button class="btn coral wide" style="margin-top:14px" onclick="closeResults()">知道了，开始玩</button></div></div>';
+  $("modal").innerHTML='<div class="overlay"><div class="modal"><button class="close" onclick="closeResults()">×</button><div class="trophy">'+INFO[mode].icon+'</div><p class="eyebrow">HOW TO PLAY</p><h2>'+INFO[mode].title+'规则</h2><div style="text-align:left;margin:18px 0;display:grid;gap:9px">'+RULES[mode].map((r,i)=>'<div style="display:grid;grid-template-columns:28px 1fr;gap:9px;align-items:start;background:#f3f6f7;padding:11px;border-radius:13px"><strong style="width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:#ffc83d">'+(i+1)+'</strong><span style="line-height:1.55;font-weight:800">'+r+'</span></div>').join('')+'</div><div class="note" style="background:#eef9f6;padding:12px;border-radius:12px">十四款游戏全部独立计分；“重开当前游戏”只会清零现在这一款。</div><button class="btn coral wide" style="margin-top:14px" onclick="closeResults()">知道了，开始玩</button></div></div>';
 };
 const EXTRA_RENDERERS={dino:renderDino,garden:renderGarden,chef:renderChef,aquarium:renderAquarium,train:renderTrain,pet:renderPet};
 render=function(){
@@ -438,7 +447,7 @@ render=function(){
 
 EXTRA_KEYS.forEach(k=>{turn[k]=0;toasts[k]=initialToast(k);logs[k]=["等待游戏开始…"]});
 resetExtraBoards();
-document.querySelector(".brand p").textContent="九款独立游戏 · 独立计分 · 随时切换";
+document.querySelector(".brand p").textContent="十四款独立游戏 · 独立计分 · 随时切换";
 $("rulesBtn").onclick=showRules;
 $("restartBtn").onclick=restartCurrent;
 $("reselectBtn").onclick=reselect;
@@ -462,7 +471,7 @@ function toggleGameMenu(){gamesCollapsed=!gamesCollapsed;renderModes()}
 renderModes=function(){
   const cards=Object.entries(INFO).map(([k,v])=>'<button class="mode '+(mode===k?'active':'')+'" onclick="setMode(\''+k+'\')"><span>'+v.icon+'</span><strong>'+v.title+'</strong><small>'+v.sub+'</small></button>').join("");
   $("modes").className="modes "+(gamesCollapsed?"menu-collapsed":"menu-open");
-  $("modes").innerHTML='<button class="game-menu-toggle" onclick="toggleGameMenu()"><strong>'+INFO[mode].icon+' 当前游戏：'+INFO[mode].title+'</strong><small>'+(gamesCollapsed?'点击展开九款游戏':'选择后自动收起')+'</small><b>⌄</b></button>'+(gamesCollapsed?"":cards);
+  $("modes").innerHTML='<button class="game-menu-toggle" onclick="toggleGameMenu()"><strong>'+INFO[mode].icon+' 当前游戏：'+INFO[mode].title+'</strong><small>'+(gamesCollapsed?'点击展开十四款游戏':'选择后自动收起')+'</small><b>⌄</b></button>'+(gamesCollapsed?"":cards);
 };
 setMode=function(m){mode=m;gamesCollapsed=true;render()};
 
@@ -542,7 +551,7 @@ RULES.island=[
 
 makeIsland=function(){
   return shuffle(["shell","shell","shell","coin","coin","gem","gem","map","map","map","key","key"])
-    .map((reward,id)=>({id,reward,points:rollPoints(),open:false}));
+    .map((reward,id)=>({id,reward,points:rollDiscoveryPoints(),open:false}));
 };
 const newPlayerBeforeEscape=newPlayer;
 newPlayer=function(name,i){
@@ -565,7 +574,7 @@ explore=function(id){
   if(!t||t.open)return;
   t.open=true;
   const actor=current(),label={shell:"发现漂亮贝壳",coin:"找到金币",gem:"发现稀有宝石",map:"找到逃生地图碎片",key:"找到古堡钥匙"}[t.reward],rare=t.points>=4;
-  finish(label+" +"+t.points,p=>{
+  finish(discoveryMessage(label,t.points),p=>{
     p.scores.island+=t.points;
     p.island.fragments+=t.reward==="map"?1:0;
     p.island.keys+=t.reward==="key"?1:0;
@@ -626,7 +635,7 @@ RULES.robot=[
   "机器人分三次组装，而且每个阶段使用不同零件。",
   "第一阶段需要智慧头部＋动力双腿＋1格升级能量；第二阶段需要机械手臂＋防护装甲＋2格能量；第三阶段需要中央芯片＋3格能量。",
   "升级时用到的零件会从“待安装”移动到“已安装”，不会消失，也不会被下一阶段重复使用。",
-  "如果再次找到已经收集或安装过的零件，它会变成1格升级能量，同时得1分。",
+  "如果再次找到已经收集或安装过的零件，它会变成1格升级能量，同时获得本次开箱分数。",
   "三次组装分别得2分、3分和5分；完成终极机器人后，五种零件都会显示为“已安装”。"
 ];
 const newPlayerBeforeRobotInstall=newPlayer;
@@ -645,18 +654,16 @@ openCrate=function(id){
   const b=crates.find(x=>x.id===id);
   if(!b||b.open)return;
   b.open=true;
+  const pts=b.points;
   if(b.reward==="energy"){
-    b.points=1;
-    finish("找到能量电池 +1分",p=>{p.robot.energy++;p.scores.robot++});
+    finish(discoveryMessage("找到能量电池",pts),p=>{p.robot.energy++;p.scores.robot+=pts},pts>=5?"rare":"good");
     return;
   }
-  const p=current(),label=PARTS[b.reward][1],pts=PARTS[b.reward][2],installed=p.robot.installed||[];
+  const p=current(),label=PARTS[b.reward][1],installed=p.robot.installed||[];
   if(p.robot.parts.includes(b.reward)||installed.includes(b.reward)){
-    b.points=1;
-    finish("重复的"+label+"转成1格升级能量 +1分",x=>{x.robot.energy++;x.scores.robot++});
+    finish(discoveryMessage("重复的"+label+"转成1格升级能量",pts),x=>{x.robot.energy++;x.scores.robot+=pts},pts>=5?"rare":"good");
   }else{
-    b.points=pts;
-    finish("获得"+label+" +"+pts+"分",x=>{x.robot.parts.push(b.reward);x.scores.robot+=pts},pts>=3?"rare":"good");
+    finish(discoveryMessage("获得"+label,pts),x=>{x.robot.parts.push(b.reward);x.scores.robot+=pts},pts>=5?"rare":"good");
   }
 };
 upgradeRobot=function(){
@@ -681,7 +688,7 @@ upgradeRobot=function(){
 };
 renderRobot=function(){
   const p=current()||newPlayer("?",0),installed=p.robot.installed||[],step=ROBOT_BUILD_STEPS[p.robot.stage];
-  return '<div class="robot-layout"><div class="factory"><div class="robot s'+p.robot.stage+'">🤖</div><div class="meter"><i style="width:'+Math.min(100,p.robot.energy*16)+'%"></i></div><p>阶段 '+p.robot.stage+' / 3 · 升级能量 '+p.robot.energy+'</p></div><div class="controls"><span class="step">02</span><h3>打开神秘零件箱</h3><p>升级用过的零件会变成“已安装”，下一阶段必须收集另一组配件。</p><div class="crates">'+crates.map(b=>'<button class="crate '+(b.open?'open':'')+'" '+(b.open?'disabled':'')+' onclick="openCrate('+b.id+')">'+(b.open?'<span>'+(b.reward==="energy"?'🔋':PARTS[b.reward][0])+'</span><small>+ '+b.points+'分</small>':'?')+'</button>').join('')+'</div><div class="inventory">'+Object.entries(PARTS).map(([k,v])=>{const status=installed.includes(k)?"installed":p.robot.parts.includes(k)?"collected":"";const label=status==="installed"?"已安装":status==="collected"?"待安装":v[2]+"分";return '<span class="part '+status+'">'+v[0]+'<small>'+v[1]+' · '+label+'</small></span>'}).join('')+'</div><div class="next-build">'+(step?'<strong>下一阶段：'+step.name+'</strong><small>'+step.parts.map(k=>PARTS[k][0]+" "+PARTS[k][1]).join(" ＋ ")+' ＋ ⚡ '+step.energy+'格升级能量</small>':'<strong>✨ 终极机器人已经完成</strong><small>五种零件全部安装完毕</small>')+'</div><div class="dual"><button class="btn soft" onclick="charge()">⚡ 补充升级能量</button><button class="btn coral" onclick="upgradeRobot()">⬆ 安装并升级</button></div><button class="btn yellow wide" style="margin-top:9px" onclick="refreshCrates()">🔄 换一批零件箱</button></div></div>';
+  return '<div class="robot-layout"><div class="factory"><div class="robot s'+p.robot.stage+'">🤖</div><div class="meter"><i style="width:'+Math.min(100,p.robot.energy*16)+'%"></i></div><p>阶段 '+p.robot.stage+' / 3 · 升级能量 '+p.robot.energy+'</p></div><div class="controls"><span class="step">02</span><h3>打开神秘零件箱</h3><p>升级用过的零件会变成“已安装”，下一阶段必须收集另一组配件。</p><div class="crates">'+crates.map(b=>'<button class="crate '+(b.open?'open':'')+'" '+(b.open?'disabled':'')+' onclick="openCrate('+b.id+')">'+(b.open?'<span>'+(b.reward==="energy"?'🔋':PARTS[b.reward][0])+'</span><small>+ '+b.points+'分</small>':'?')+'</button>').join('')+'</div><div class="inventory">'+Object.entries(PARTS).map(([k,v])=>{const status=installed.includes(k)?"installed":p.robot.parts.includes(k)?"collected":"";const label=status==="installed"?"已安装":status==="collected"?"待安装":"待收集";return '<span class="part '+status+'">'+v[0]+'<small>'+v[1]+' · '+label+'</small></span>'}).join('')+'</div><div class="next-build">'+(step?'<strong>下一阶段：'+step.name+'</strong><small>'+step.parts.map(k=>PARTS[k][0]+" "+PARTS[k][1]).join(" ＋ ")+' ＋ ⚡ '+step.energy+'格升级能量</small>':'<strong>✨ 终极机器人已经完成</strong><small>五种零件全部安装完毕</small>')+'</div><div class="dual"><button class="btn soft" onclick="charge()">⚡ 补充升级能量</button><button class="btn coral" onclick="upgradeRobot()">⬆ 安装并升级</button></div><button class="btn yellow wide" style="margin-top:9px" onclick="refreshCrates()">🔄 换一批零件箱</button></div></div>';
 };
 const progressValueBeforeRobotInstall=progressValue;
 progressValue=function(p){
@@ -834,4 +841,362 @@ renderStudents=function(){
 loadSavedStudentNames();
 selected=selected.filter(name=>STUDENTS.includes(name));
 render();
-</script></body></html>
+</script>
+<style>
+/* Keep longer rule dialogs usable on small screens. */
+.overlay>.modal{max-height:calc(100vh - 36px);max-height:calc(100dvh - 36px);overflow-y:auto}
+</style>
+<script>
+// Only discovery actions use the new pool; task completion rewards stay unchanged.
+["island","robot","dino","garden","chef","aquarium","train","pet"].forEach(k=>{
+  RULES[k].push("随机发现奖励：1–3分占98%，5分占1.9%，10分仅占0.1%；每次独立随机，不保证出现。完成任务的奖励按原规则计算。");
+});
+</script>
+<style>
+/* New scenes are scoped so the nine existing games keep their original styles. */
+.five-game{min-height:590px;display:grid;grid-template-columns:.86fr 1.14fr;gap:22px;align-items:center}
+.five-game .five-scene{min-height:485px;border-radius:29px;display:grid;place-items:center;align-content:center;position:relative;overflow:hidden;box-shadow:inset 0 0 0 7px #ffffff6e}
+.five-game .five-scene.five-farm{background:linear-gradient(#82dced 0 61%,#7ac35b 61%)}
+.five-game .five-scene.five-rocket{background:radial-gradient(circle at 75% 18%,#fff 0 2%,transparent 2.5%),radial-gradient(circle at 25% 30%,#fff 0 1.5%,transparent 2%),linear-gradient(#253971,#101d44)}
+.five-game .five-scene.five-rescue{background:linear-gradient(#8cdded 0 58%,#78c75e 58%)}
+.five-game .five-scene.five-cake{background:linear-gradient(145deg,#fff0f6,#ffe3b6)}
+.five-game .five-scene.five-weather{background:linear-gradient(#6dc9ed,#d9f6ff)}
+.five-game .five-scene-icon{font-size:clamp(105px,13vw,170px);line-height:1;filter:drop-shadow(0 12px 0 #17365025)}
+.five-game .five-scene-title{margin-top:8px;background:#fff;color:var(--ink);padding:7px 13px;border-radius:999px;font-weight:1000}
+.five-game .five-scene-progress{margin-top:12px;width:72%;height:13px;padding:3px;background:#1736502e;border-radius:99px}
+.five-game .five-scene-progress i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--mint),var(--yellow))}
+.five-game .five-completed{font-weight:900;color:#173650}
+.five-game .five-rocket .five-completed{color:#fff}
+.five-game .five-rocket .five-scene-progress{background:#ffffff38}
+.five-game .five-controls{min-width:0;padding:8px}
+.five-game .five-step{display:block;font-size:64px;color:#e5ecef;font-weight:1000;line-height:1}
+.five-game .five-controls h3{margin:-7px 0 6px;font-size:24px}
+.five-game .five-controls>p{margin:0 0 12px;color:var(--muted);font-weight:800;line-height:1.55}
+.five-game .five-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.five-game .five-tile{aspect-ratio:1.08;border:0;border-radius:14px;background:#f4b44e;box-shadow:inset 0 0 0 4px #c37b2c,0 5px 0 #8c5926;cursor:pointer;font-size:25px;font-weight:1000;display:grid;place-items:center;align-content:center;color:var(--ink)}
+.five-game .five-tile.five-open{background:#fff6dc;box-shadow:inset 0 0 0 3px #dfcca0;cursor:default}
+.five-game .five-tile.five-rare{background:#eee0ff;box-shadow:inset 0 0 0 3px #b48be3}
+.five-game .five-tile small{display:block;font-size:11px}
+.five-game .five-inventory{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:14px 0}
+.five-game .five-item{border:2px solid var(--line);border-radius:12px;padding:8px 4px;background:#f8fbfc;text-align:center;font-size:24px}
+.five-game .five-item small,.five-game .five-item b{display:block}
+.five-game .five-item small{font-size:10px;color:var(--muted);font-weight:900}
+.five-game .five-item b{font-size:12px}
+.five-game .five-item.five-ready{border-color:var(--mint);background:#e9fff8}
+.five-game .five-goal{margin:11px 0;padding:11px;border:2px solid var(--yellow);border-radius:14px;background:#fff8d6;line-height:1.45;font-weight:900;font-size:13px}
+.five-game .five-goal strong{display:block;color:#985c00}
+.five-game .five-done-note{margin:10px 0;padding:11px;text-align:center;border-radius:13px;background:#e9fff7;color:#247a67;font-weight:1000}
+@media(max-width:860px){.five-game{grid-template-columns:1fr}}
+@media(max-width:570px){.five-game .five-tiles{gap:6px}.five-game .five-inventory{grid-template-columns:1fr 1fr}.five-game .five-scene{min-height:350px}}
+</style>
+<script>
+const FIVE_GAMES={
+  farm:{icon:"🌱",title:"农场成长记",sub:"收集阳光雨露，让作物成长",scene:"farm",goal:"把种子培育到成熟并完成收获",items:{seed:["🌰","种子"],water:["💧","水滴"],sun:["☀️","阳光"]},pool:["seed","water","sun","water","sun","seed","water","sun","water","seed","sun","water"],rules:["点击外观相同的农场补给箱，揭晓种子、水滴或阳光，并领取随机发现分数。","作物分三步成长，每一步需要的材料会显示在游戏区。材料齐全后点击“让作物成长”。","前两次成长不加分，第三次完成收获额外奖励5分；收获后可以继续种植下一株作物。","每次有效行动后自动换人；老师也可以手动切换或撤销上一步。"]},
+  rocket:{icon:"🚀",title:"火箭发射基地",sub:"集齐零件，组装并发射火箭",scene:"rocket",goal:"集齐五种关键部件并成功发射火箭",items:{body:["🛩️","火箭机身"],engine:["🔥","发动机"],cockpit:["🪟","驾驶舱"],nav:["🧭","导航仪"],fuel:["⛽","燃料箱"]},pool:["body","engine","cockpit","nav","fuel","body","engine","fuel","nav","cockpit","fuel","engine"],rules:["打开神秘零件箱，领取零件和随机发现分数。","火箭必须集齐机身、发动机、驾驶舱、导航仪和燃料箱，缺一不可。","五种部件全部集齐后会自动提示；点击“组装并发射”额外奖励5分。","发射会用掉一整套部件，之后可以继续收集并再次发射。"]},
+  rescue:{icon:"🛟",title:"动物救援队",sub:"寻找动物，护送它们安全回家",scene:"rescue",goal:"找到五种走失动物并一起送回家",items:{rabbit:["🐰","小兔"],fox:["🦊","小狐狸"],penguin:["🐧","小企鹅"],turtle:["🐢","小海龟"],puppy:["🐶","小狗"]},pool:["rabbit","fox","penguin","turtle","puppy","rabbit","fox","penguin","turtle","puppy","rabbit","fox"],rules:["选择一块神秘救援区域，找到动物时领取随机发现分数。","需要集齐小兔、小狐狸、小企鹅、小海龟和小狗五种动物。","五种动物全部找到后会自动提示；点击“护送动物回家”额外奖励5分。","完成一次救援后动物安全回家，可以继续寻找下一组走失动物。"]},
+  cake:{icon:"🎂",title:"彩虹蛋糕工坊",sub:"收集食材，完成庆祝蛋糕",scene:"cake",goal:"集齐五种食材并制作完整彩虹蛋糕",items:{base:["🍰","蛋糕胚"],cream:["🥛","奶油"],fruit:["🍓","水果"],candle:["🕯️","蜡烛"],topper:["🌈","彩虹装饰"]},pool:["base","cream","fruit","candle","topper","cream","fruit","base","candle","topper","fruit","cream"],rules:["打开神秘食材盒，领取食材和随机发现分数。","制作彩虹蛋糕需要蛋糕胚、奶油、水果、蜡烛和彩虹装饰。","五种食材全部集齐后会自动提示；点击“制作彩虹蛋糕”额外奖励5分。","完成后会消耗一整套食材，可以马上开始制作下一只蛋糕。"]},
+  weather:{icon:"🌦️",title:"云朵天气站",sub:"收集天气图标，完成天气图鉴",scene:"weather",goal:"找齐六种天气，完成一套天气图鉴",items:{sun:["☀️","晴天"],cloud:["☁️","多云"],rain:["🌧️","下雨"],wind:["🌬️","大风"],snow:["❄️","下雪"],rainbow:["🌈","彩虹"]},pool:["sun","cloud","rain","wind","snow","rainbow","sun","cloud","rain","wind","snow","rainbow"],rules:["点击神秘云团，揭晓一种天气并领取随机发现分数。","天气图鉴需要晴天、多云、下雨、大风、下雪和彩虹六种天气。","六种天气全部集齐后会自动提示；点击“完成天气图鉴”额外奖励5分。","完成后会扣除本套的六种天气图标，可以继续收集下一套。"]}
+};
+const FIVE_KEYS=Object.keys(FIVE_GAMES);
+let fiveBoards=Object.fromEntries(FIVE_KEYS.map(k=>[k,fiveMakeBoard(k)]));
+
+function fiveMakeBoard(k){return shuffle(FIVE_GAMES[k].pool).map((item,id)=>({id,item,open:false,points:0}))}
+function fiveEmptyMode(k){
+  if(k==="farm")return{seed:0,water:0,sun:0,stage:0,harvests:0};
+  if(k==="rocket")return{items:{},launches:0};
+  if(k==="rescue")return{items:{},missions:0};
+  if(k==="cake")return{items:{},cakes:0};
+  return{items:{},albums:0};
+}
+function fiveCountItem(p,k,item){return k==="farm"?p.farm[item]||0:p[k].items[item]||0}
+function fiveAddItem(p,k,item){
+  if(k==="farm")p.farm[item]=(p.farm[item]||0)+1;
+  else p[k].items[item]=(p[k].items[item]||0)+1;
+}
+function fiveFarmNeed(stage){return[{seed:1,water:1,sun:1},{seed:0,water:2,sun:1},{seed:0,water:2,sun:2}][stage]||null}
+function fiveHasNeed(p,k){
+  if(k==="farm"){
+    const need=fiveFarmNeed(p.farm.stage);
+    return!!need&&Object.entries(need).every(([item,n])=>fiveCountItem(p,k,item)>=n);
+  }
+  return Object.keys(FIVE_GAMES[k].items).every(item=>fiveCountItem(p,k,item)>=1);
+}
+function fiveCompletedCount(p,k=mode){return k==="farm"?p.farm.harvests:k==="rocket"?p.rocket.launches:k==="rescue"?p.rescue.missions:k==="cake"?p.cake.cakes:p.weather.albums}
+function fiveCompletionName(k=mode){return{farm:"已收获",rocket:"已发射",rescue:"已救援",cake:"已完成",weather:"已完成图鉴"}[k]}
+function fiveReadyTitle(k,p){
+  if(k==="farm")return p.farm.stage===2?"收获所需材料已经集齐！":"这一阶段的成长材料已经集齐！";
+  return{rocket:"火箭部件完整收集一套！",rescue:"五种走失动物已经全部找到！",cake:"彩虹蛋糕食材完整收集一套！",weather:"六种天气完整收集一套！"}[k];
+}
+function fiveCompleteLabel(p){
+  if(mode==="farm")return p.farm.stage===2?"🌾 收获成熟作物 +5":"🌱 让作物成长";
+  return{rocket:"🚀 组装并发射 +5",rescue:"🛟 护送动物回家 +5",cake:"🎂 制作彩虹蛋糕 +5",weather:"🌈 完成天气图鉴 +5"}[mode];
+}
+function fiveStageIcon(p){
+  if(mode==="farm")return["🌰","🌱","🌻"][p.farm.stage];
+  if(mode==="rocket")return Object.values(p.rocket.items).filter(n=>n>0).length>=3?"🚀":"🛰️";
+  if(mode==="rescue")return"🏕️";
+  if(mode==="cake")return"🎂";
+  return Object.values(p.weather.items).filter(n=>n>0).length>=5?"🌈":"🌦️";
+}
+
+function collectFiveTile(id){
+  if(!FIVE_GAMES[mode]||!guard())return;
+  const k=mode,tile=fiveBoards[k].find(x=>x.id===id);
+  if(!tile||tile.open)return;
+  const points=rollDiscoveryPoints(),label=FIVE_GAMES[k].items[tile.item][1];
+  finish(discoveryMessage("获得"+label,points),p=>{
+    tile.open=true;
+    tile.points=points;
+    fiveAddItem(p,k,tile.item);
+    p.scores[k]+=points;
+  },points>=5?"rare":"good");
+}
+function refreshFiveBoard(){
+  if(!FIVE_GAMES[mode]||!guard())return;
+  fiveBoards[mode]=fiveMakeBoard(mode);
+  announce("已换上一批全新的神秘区域");
+  render();
+}
+function finishFiveGoal(){
+  if(!FIVE_GAMES[mode]||!guard())return;
+  const k=mode,p=current();
+  if(!fiveHasNeed(p,k)){announce("条件还没有全部集齐，继续寻找吧");render();return}
+  if(k==="farm"){
+    const need=fiveFarmNeed(p.farm.stage),harvest=p.farm.stage===2;
+    finish(harvest?"完成一轮收获 +5分":"作物成长到第"+(p.farm.stage+2)+"阶段（本次成长不加分）",actor=>{
+      Object.entries(need).forEach(([item,n])=>actor.farm[item]-=n);
+      actor.farm.stage++;
+      if(harvest){actor.farm.harvests++;actor.farm.stage=0;actor.scores.farm+=5}
+    },harvest?"rare":"good");
+    return;
+  }
+  const message={rocket:"火箭成功发射",rescue:"动物安全回家",cake:"彩虹蛋糕制作完成",weather:"天气图鉴完成"}[k];
+  const counter={rocket:"launches",rescue:"missions",cake:"cakes",weather:"albums"}[k];
+  finish(message+" +5分",actor=>{
+    Object.keys(FIVE_GAMES[k].items).forEach(item=>actor[k].items[item]-=1);
+    actor[k][counter]++;
+    actor.scores[k]+=5;
+  },"rare");
+}
+
+function fiveRenderGame(){
+  const g=FIVE_GAMES[mode],p=current()||newPlayer("?",0),entries=Object.entries(g.items);
+  const allOpen=fiveBoards[mode].every(tile=>tile.open),got=entries.filter(([item])=>fiveCountItem(p,mode,item)>0).length;
+  const goalText=mode==="farm"
+    ?"当前需要："+Object.entries(fiveFarmNeed(p.farm.stage)).filter(([,n])=>n).map(([item,n])=>g.items[item][0]+g.items[item][1]+"×"+n).join("、")
+    :"每种物品至少1个，全部集齐才能完成";
+  return '<div class="five-game"><div class="five-scene five-'+g.scene+'"><div class="five-scene-icon">'+fiveStageIcon(p)+'</div><div class="five-scene-title">'+g.title+'</div><div class="five-scene-progress"><i style="width:'+Math.round(got/entries.length*100)+'%"></i></div><p class="five-completed">'+fiveCompletionName()+' '+fiveCompletedCount(p)+' 次</p></div><div class="five-controls"><span class="five-step">'+String(Object.keys(INFO).indexOf(mode)+1).padStart(2,"0")+'</span><h3>'+g.goal+'</h3><p>选择一个“？”揭晓内容，通常得1–3分，偶尔5分，极罕见10分。</p><div class="five-tiles">'+fiveBoards[mode].map(tile=>'<button class="five-tile '+(tile.open?'five-open '+(tile.points>=5?'five-rare':''):'')+'" '+(tile.open?'disabled':'')+' onclick="collectFiveTile('+tile.id+')" aria-label="'+(tile.open?g.items[tile.item][1]+'，已获得'+tile.points+'分':'打开第'+(tile.id+1)+'个神秘区域')+'">'+(tile.open?'<span>'+g.items[tile.item][0]+'</span><small>+'+tile.points+'分</small>':'?')+'</button>').join("")+'</div><div class="five-inventory">'+entries.map(([item,value])=>'<div class="five-item '+(fiveCountItem(p,mode,item)>0?'five-ready':'')+'"><span>'+value[0]+'</span><b>'+value[1]+'</b><small>已有 '+fiveCountItem(p,mode,item)+'</small></div>').join("")+'</div><div class="five-goal"><strong>🎯 完成条件</strong>'+goalText+(mode==="farm"?'<br>前两次成长不加分，完成收获奖励5分。':'')+'</div><button class="btn coral wide" '+(started&&fiveHasNeed(p,mode)?'':'disabled')+' onclick="finishFiveGoal()">'+fiveCompleteLabel(p)+'</button>'+(allOpen?'<div class="five-done-note">这一批已经全部打开，请刷新继续寻找。</div>':'')+'<button class="btn yellow wide" style="margin-top:9px" onclick="refreshFiveBoard()">🔄 刷新神秘区域</button></div></div>';
+}
+
+const fivePreviousNewPlayer=newPlayer;
+newPlayer=function(name,i){
+  const p=fivePreviousNewPlayer(name,i);
+  FIVE_KEYS.forEach(k=>{p.scores[k]=0;p[k]=fiveEmptyMode(k)});
+  return p;
+};
+const fivePreviousResetPlayerMode=resetPlayerMode;
+resetPlayerMode=function(p,k){
+  if(FIVE_GAMES[k]){p.scores[k]=0;p[k]=fiveEmptyMode(k);return}
+  return fivePreviousResetPlayerMode(p,k);
+};
+const fivePreviousResetExtraBoards=resetExtraBoards;
+resetExtraBoards=function(){
+  fivePreviousResetExtraBoards();
+  fiveBoards=Object.fromEntries(FIVE_KEYS.map(k=>[k,fiveMakeBoard(k)]));
+};
+const fivePreviousInitialToast=initialToast;
+initialToast=function(k){return FIVE_GAMES[k]?"先选择小朋友，再开始游戏吧！":fivePreviousInitialToast(k)};
+const fivePreviousRestartCurrent=restartCurrent;
+restartCurrent=function(){
+  if(FIVE_GAMES[mode]&&started&&current())fiveBoards[mode]=fiveMakeBoard(mode);
+  return fivePreviousRestartCurrent();
+};
+const fivePreviousProgressValue=progressValue;
+progressValue=function(p){return FIVE_GAMES[mode]?fiveCompletedCount(p):fivePreviousProgressValue(p)};
+const fivePreviousRenderProgress=renderProgress;
+renderProgress=function(){
+  if(!FIVE_GAMES[mode])return fivePreviousRenderProgress();
+  const p=current();
+  if(!p){$("progress").innerHTML="";return}
+  const rows=[[fiveCompletionName(),fiveCompletedCount(p)+"次"],["当前收集",Object.keys(FIVE_GAMES[mode].items).filter(item=>fiveCountItem(p,mode,item)>0).length+" / "+Object.keys(FIVE_GAMES[mode].items).length],[mode==="farm"?"当前阶段":"可否完成",mode==="farm"?(p.farm.stage+1)+" / 3":fiveHasNeed(p,mode)?"可以":"继续收集"]];
+  if(mode==="farm")rows.push(["可否成长 / 收获",fiveHasNeed(p,mode)?"可以":"继续收集"]);
+  $("progress").innerHTML='<div class="progress" style="--pc:'+p.color+'"><div class="phead"><span class="avatar" style="--pc:'+p.color+'">'+escapeStudentName(p.name[0]||"?")+'</span><div><small>当前玩家</small><b>'+escapeStudentName(p.name)+'</b></div><b>'+p.scores[mode]+' 分</b></div><section>'+rows.map(row=>'<p><span>'+row[0]+'</span><strong>'+row[1]+'</strong></p>').join("")+'</section></div>';
+};
+const fivePreviousCompletionInfo=completionInfo;
+completionInfo=function(k,p){
+  if(!FIVE_GAMES[k])return fivePreviousCompletionInfo(k,p);
+  if(!p||!fiveHasNeed(p,k))return null;
+  const message=k==="farm"&&p.farm.stage<2
+    ?"本阶段材料已备齐。轮到这位小朋友时，可以点击“让作物成长”；本次成长不加分，完成第三阶段收获时奖励5分。"
+    :"全部条件已经满足。轮到这位小朋友时，可以点击完成按钮获得额外5分。";
+  return{key:"five-"+k+(k==="farm"?"-stage-"+p.farm.stage:"-ready"),icon:FIVE_GAMES[k].icon,title:fiveReadyTitle(k,p),message};
+};
+
+FIVE_KEYS.forEach(k=>{
+  INFO[k]={icon:FIVE_GAMES[k].icon,title:FIVE_GAMES[k].title,sub:FIVE_GAMES[k].sub};
+  RULES[k]=[...FIVE_GAMES[k].rules,"随机发现奖励：1–3分占98%，5分占1.9%，10分仅占0.1%；每次独立随机，不保证出现。整套目标完成奖励仍为5分。"];
+  EXTRA_RENDERERS[k]=fiveRenderGame;
+  turn[k]=0;
+  toasts[k]=initialToast(k);
+  logs[k]=["等待游戏开始…"];
+  players.forEach(p=>{p.scores[k]=0;p[k]=fiveEmptyMode(k)});
+});
+render();
+</script>
+
+<style>
+.undo-feedback{flex-basis:100%;grid-column:1/-1;margin:2px 0 0;text-align:right;color:var(--muted);font-size:11px;font-weight:800;line-height:1.5}
+.undo-modal-action{margin-top:10px}
+@media(max-width:560px){.undo-feedback{text-align:left}}
+</style>
+<script>
+/* Each entry is the complete state before one effective user action. */
+(function installUndo(){
+  const MAX_UNDO_STEPS=80,history=[];
+  let actionDepth=0,restoring=false;
+  const actions=document.querySelector(".actions");
+  const undoButton=document.createElement("button");
+  undoButton.id="undoBtn";
+  undoButton.type="button";
+  undoButton.className="btn soft";
+  undoButton.textContent="↶ 撤销上一步";
+  undoButton.disabled=true;
+  actions.insertBefore(undoButton,$("restartBtn"));
+  const feedback=document.createElement("span");
+  feedback.id="undoStatus";
+  feedback.className="undo-feedback";
+  feedback.setAttribute("role","status");
+  feedback.setAttribute("aria-live","polite");
+  feedback.hidden=true;
+  actions.appendChild(feedback);
+
+  function copy(value){return JSON.parse(JSON.stringify(value))}
+  function rosterKey(){return JSON.stringify(STUDENTS)}
+  function gameData(){
+    return {selected,players,started,island,crates,chefBoxes,seaSpots,trainBoxes,fiveBoards,turn};
+  }
+  function snapshot(){
+    const modalCopy=$("modal").cloneNode(true);
+    modalCopy.querySelectorAll("[data-undo-control]").forEach(node=>node.remove());
+    return {
+      data:copy(gameData()),mode,gamesCollapsed,toasts:copy(toasts),logs:copy(logs),
+      modal:modalCopy.innerHTML,roster:rosterKey()
+    };
+  }
+  function describe(entry){return INFO[entry.before.mode].title+" · "+entry.label}
+  function showFeedback(message){feedback.textContent=message;feedback.hidden=!message}
+  function updateControls(){
+    const entry=history[history.length-1];
+    undoButton.disabled=!entry;
+    undoButton.title=entry?"撤销："+describe(entry)+"（可连续撤销，最多保留80步）":"暂无可撤销的操作";
+    undoButton.setAttribute("aria-label",entry?"撤销上一步："+describe(entry):"撤销上一步，暂无记录");
+    document.querySelectorAll("[data-undo-control]").forEach(button=>{
+      button.disabled=!entry;
+      button.title=undoButton.title;
+    });
+  }
+  function addPopupUndo(){
+    const popup=$("modal").querySelector(".set-complete,.escape-success");
+    if(!popup||popup.querySelector("[data-undo-control]"))return;
+    const button=document.createElement("button");
+    button.type="button";
+    button.className="btn soft wide undo-modal-action";
+    button.setAttribute("data-undo-control","");
+    button.textContent="↶ 撤销上一步";
+    button.onclick=undoLastAction;
+    popup.appendChild(button);
+    updateControls();
+  }
+  function undoLastAction(){
+    if(restoring||actionDepth||!history.length)return;
+    const entry=history[history.length-1];
+    if(entry.before.roster!==rosterKey()){
+      history.length=0;
+      showFeedback("学生名单已更新，撤销记录已清空。");
+      updateControls();
+      return;
+    }
+    history.pop();
+    restoring=true;
+    try{
+      const saved=entry.before,d=copy(saved.data);
+      selected=d.selected;players=d.players;started=d.started;
+      island=d.island;crates=d.crates;chefBoxes=d.chefBoxes;
+      seaSpots=d.seaSpots;trainBoxes=d.trainBoxes;fiveBoards=d.fiveBoards;turn=d.turn;
+      mode=saved.mode;gamesCollapsed=saved.gamesCollapsed;
+      toasts=copy(saved.toasts);logs=copy(saved.logs);
+      $("modal").innerHTML=saved.modal;
+      render();
+      addPopupUndo();
+      showFeedback("已撤销："+describe(entry)+"。");
+    }finally{
+      restoring=false;
+      updateControls();
+    }
+  }
+  window.undoLastAction=undoLastAction;
+  undoButton.onclick=undoLastAction;
+
+  function wrapAction(name,label,eligible){
+    const original=window[name];
+    if(typeof original!=="function")return;
+    window[name]=function(...args){
+      if(restoring||actionDepth||(eligible&&!eligible.apply(this,args)))return original.apply(this,args);
+      const before=snapshot(),beforeData=JSON.stringify(before.data);
+      actionDepth++;
+      try{
+        return original.apply(this,args);
+      }finally{
+        actionDepth--;
+        // Validation messages do not count as actions; resources, turns and boards do.
+        if(beforeData!==JSON.stringify(gameData())){
+          history.push({before,label});
+          if(history.length>MAX_UNDO_STEPS)history.shift();
+          showFeedback("");
+        }
+        addPopupUndo();
+        updateControls();
+      }
+    };
+  }
+  const actionLabels={
+    collectFiveTile:"探索神秘区域",refreshFiveBoard:"刷新神秘区域",finishFiveGoal:"完成当前目标",
+    toggleStudent:"选择小朋友",startGame:"开始新局",restartCurrent:"重开当前游戏",
+    nextPlayer:"手动换人",selectPlayer:"指定小朋友",
+    explore:"探索迷雾",refreshIsland:"刷新荒岛",
+    openCrate:"打开零件箱",refreshCrates:"更换零件箱",charge:"补充升级能量",upgradeRobot:"安装并升级机器人",
+    gather:"收集建造材料",buildCastle:"建造城堡",
+    adoptDino:"孵化恐龙",findDinoFood:"寻找恐龙食物",growDino:"喂养恐龙成长",newDinoEgg:"领取新恐龙蛋",
+    collectGarden:"打开园艺包",growGarden:"培育花朵",newGarden:"开启新花圃",
+    openChefBox:"打开冰箱",refreshChef:"补充冰箱",cookDish:"制作菜品",
+    dive:"探索潜水点",refreshSea:"刷新海域",completeAquarium:"完成水族箱",
+    openTrainBox:"打开快递包裹",refreshTrain:"补充快递包裹",launchTrain:"火车发车",
+    adoptPet:"领养宠物",carePet:"照顾宠物",growPet:"陪伴宠物成长",newPet:"准备领养新宠物"
+  };
+  Object.entries(actionLabels).forEach(([name,label])=>wrapAction(name,label));
+  wrapAction("reselect","重新选人",()=>started||selected.length>0||players.length>0);
+
+  // These two buttons captured function references before this extension loaded.
+  $("restartBtn").onclick=()=>restartCurrent();
+  $("reselectBtn").onclick=()=>reselect();
+
+  // The roster is a saved setting, not game history. Do not resurrect deleted names.
+  ["addStudentName","removeStudentName","restoreDefaultStudentNames"].forEach(name=>{
+    const original=window[name];
+    window[name]=function(...args){
+      const before=rosterKey();
+      try{return original.apply(this,args)}finally{
+        if(before!==rosterKey()){
+          history.length=0;
+          showFeedback("学生名单已更新，撤销记录已清空。");
+          updateControls();
+        }
+      }
+    };
+  });
+  const renderBeforeUndo=render;
+  render=function(){const result=renderBeforeUndo.apply(this,arguments);updateControls();return result};
+  updateControls();
+})();
+</script>
+</body></html>
